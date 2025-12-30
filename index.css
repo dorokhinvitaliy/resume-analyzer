@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Глобальные стили приложения */
+body {
+  @apply bg-brand-dark text-brand-light;
+}
+
+
